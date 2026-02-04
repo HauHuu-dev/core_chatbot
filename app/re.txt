@@ -1,0 +1,5 @@
+pip install -U \
+langchain langgraph fastapi uvicorn \
+langchain-huggingface transformers bitsandbytes \
+langchain-qdrant qdrant-client \
+flashrank sentence-transformers
